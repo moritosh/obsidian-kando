@@ -45,6 +45,10 @@ Add the changes under `### Unreleased` in the changelog below, commit, then run 
 
 ## Changelog
 
+### Unreleased
+
+- Updated dependencies, including Preact 11.3.0 and the Obsidian API 1.16.0.
+
 ### 1.2.2
 
 - Updated dependencies, including Preact 11.1.0.
